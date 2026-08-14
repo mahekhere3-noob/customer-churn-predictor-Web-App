@@ -1,0 +1,601 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+7000-LLVPA,Male,0,Yes,No,32,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),29.59,948.17,No
+7001-PRHEB,Female,0,Yes,No,44,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,102.5,4559.88,Yes
+7002-WAQWJ,Female,0,Yes,No,11,Yes,No,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),66.34,722.44,No
+7003-ETRAP,Male,0,Yes,No,45,No,No phone service,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,89.15,4051.21,No
+7004-AKHWZ,Male,1,Yes,Yes,67,Yes,Yes,DSL,Yes,No,No,No,Yes,No,One year,Yes,Credit card (automatic),65.98,4417.52,Yes
+7005-STABU,Female,0,Yes,Yes,9,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,99.38,921.14,No
+7006-LNSJS,Male,0,Yes,No,23,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,No,Mailed check,101.93,2378.32,Yes
+7007-TFSEH,Female,0,Yes,No,50,No,No phone service,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,68.04,3381.54,No
+7008-UZBRP,Male,0,Yes,Yes,45,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),75.03,3366.65,No
+7009-QUBTG,Male,0,No,No,49,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Two year,No,Bank transfer (automatic),79.98,3898.36,No
+7010-DLARP,Female,0,Yes,No,40,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,56.16,2221.8,No
+7011-NAUAG,Female,0,No,No,49,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,32.37,1599.47,No
+7012-KSKVY,Female,0,No,No,44,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),89.11,3916.91,No
+7013-UAUEX,Female,0,Yes,No,5,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),113.4,568.05,Yes
+7014-ZCCSD,Female,0,No,Yes,54,Yes,Yes,DSL,Yes,Yes,No,No,No,No,One year,Yes,Electronic check,62.63,3393.14,No
+7015-ZNPWF,Female,0,Yes,No,32,No,No phone service,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,94.65,2991.65,No
+7016-PZAED,Female,0,Yes,No,3,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),23.47,96.15,No
+7017-JDEWM,Male,0,Yes,No,29,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,Two year,No,Electronic check,71.3,2060.72,No
+7018-JLZMM,Female,0,Yes,No,31,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,67.92,2116.17,Yes
+7019-YAMTN,Male,1,Yes,Yes,6,Yes,No,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,63.15,391.31,Yes
+7020-WXJVF,Female,1,Yes,Yes,72,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,104.48,7549.98,No
+7021-FZAJR,Male,0,No,Yes,16,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),82.28,1314.38,Yes
+7022-KWGPD,Male,0,Yes,No,24,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check,102.01,2405.77,Yes
+7023-FETES,Female,0,No,No,32,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,93.0,2977.14,Yes
+7024-JPWWA,Female,1,No,Yes,60,Yes,Yes,DSL,No,No,Yes,No,No,No,Two year,No,Mailed check,54.68,3284.81,No
+7025-UYSER,Female,0,No,No,54,Yes,Yes,DSL,No,No,Yes,No,No,No,One year,No,Bank transfer (automatic),57.44,3081.07,No
+7026-RRLNR,Male,0,Yes,No,56,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check,78.73,4411.83,No
+7027-MUTHQ,Female,0,No,No,17,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.95,314.93,No
+7028-UMTDK,Female,0,No,No,61,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,No,Electronic check,91.68,5565.62,No
+7029-SXRRJ,Male,0,No,Yes,60,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),108.73,6537.23,No
+7030-SJBFQ,Male,0,Yes,Yes,33,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),110.42,3632.59,No
+7031-ZMWUP,Male,0,No,No,39,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,71.06,2763.21,No
+7032-VKLTR,Male,0,No,Yes,2,No,No phone service,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check,74.5,139.75,Yes
+7033-NLZBB,Female,1,Yes,No,55,No,No phone service,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,69.91,3869.76,Yes
+7034-MAJPK,Female,0,Yes,Yes,70,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,23.23,1625.28,No
+7035-EGQYU,Male,0,Yes,Yes,34,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),86.84,2954.14,No
+7036-PDFLF,Female,0,No,Yes,39,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Two year,No,Credit card (automatic),94.36,3671.23,No
+7037-SJWGM,Female,0,Yes,No,36,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,62.76,2268.62,No
+7038-TEUQR,Male,0,Yes,Yes,6,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Two year,Yes,Electronic check,76.84,488.03,No
+7039-LYUEP,Female,1,No,Yes,45,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,78.01,3523.41,Yes
+7040-XGNUG,Male,0,Yes,No,52,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),95.59,4984.42,Yes
+7041-NPEEP,Female,1,Yes,No,67,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),35.36,2381.24,No
+7042-EYNSK,Female,0,No,No,67,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,No,Mailed check,93.15,6213.45,No
+7043-HMTKG,Male,0,No,Yes,35,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,No,Mailed check,104.68,3646.28,Yes
+7044-DPSNG,Male,0,No,No,70,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check,90.16,6307.1,No
+7045-FKJEY,Female,0,No,Yes,38,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,25.41,951.06,No
+7046-HGQVM,Male,1,Yes,No,46,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check,102.15,4677.61,No
+7047-SCNBD,Female,0,No,Yes,43,No,No phone service,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,74.53,3167.35,Yes
+7048-QEAEU,Female,0,No,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.83,1328.83,No
+7049-QKZKX,Female,0,Yes,No,53,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,75.78,4011.21,Yes
+7050-JACGE,Female,0,Yes,Yes,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,30.77,244.77,No
+7051-DKZEF,Male,0,Yes,Yes,5,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Credit card (automatic),65.84,313.34,No
+7052-ZEVQY,Male,0,Yes,Yes,29,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,One year,No,Credit card (automatic),79.23,2299.25,No
+7053-PQFPS,Male,0,Yes,No,37,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),98.68,3642.48,No
+7054-ZCDAU,Male,0,Yes,Yes,48,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),86.17,4157.97,No
+7055-BXJGZ,Male,0,No,No,35,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),90.47,3163.22,No
+7056-TPXUR,Female,0,Yes,No,37,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,71.19,2647.96,Yes
+7057-HZTYZ,Male,0,No,No,67,Yes,Yes,DSL,No,Yes,No,Yes,No,No,One year,Yes,Electronic check,56.77,3807.65,No
+7058-PJYZC,Female,0,No,No,24,Yes,No,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,57.73,1357.48,No
+7059-RQTZG,Female,0,No,No,36,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),56.89,2046.23,No
+7060-ZRBND,Female,1,No,Yes,40,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic),99.72,3964.09,No
+7061-YUXQK,Female,0,Yes,No,34,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),86.12,2925.92,No
+7062-LYDXL,Male,0,No,No,70,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),59.78,4169.7,Yes
+7063-QSBDD,Female,0,Yes,No,70,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,21.38,1504.24,No
+7064-UBQCU,Male,0,No,No,37,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),93.33,3426.36,Yes
+7065-ZKFLS,Male,0,Yes,No,32,Yes,No,Fiber optic,No,No,No,No,No,Yes,Two year,No,Credit card (automatic),92.6,2963.49,No
+7066-TRPRF,Female,0,Yes,Yes,42,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),86.26,3634.37,Yes
+7067-EYPWR,Male,0,No,No,13,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),74.92,992.11,Yes
+7068-LPSEM,Male,0,Yes,No,31,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,88.17,2717.99,No
+7069-TCBDQ,Male,1,No,No,15,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),100.6,1509.36,Yes
+7070-FLDGA,Female,0,Yes,No,10,Yes,No,DSL,Yes,Yes,No,Yes,No,No,One year,No,Mailed check,62.61,629.78,Yes
+7071-VMENY,Male,0,Yes,No,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,30.25,212.44,No
+7072-VXKJH,Male,0,No,No,42,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,24.38,994.33,No
+7073-HYDWX,Male,0,No,No,0,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,104.06, ,No
+7074-WRWAV,Female,0,Yes,Yes,47,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),28.36,1389.01,No
+7075-NZCYP,Male,0,Yes,No,31,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),22.74,699.48,No
+7076-CNABN,Male,1,Yes,Yes,26,Yes,Yes,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,70.46,1794.14,No
+7077-VCGKN,Male,0,No,Yes,56,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),97.21,5432.11,No
+7078-ARMZH,Female,0,No,No,39,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,One year,Yes,Electronic check,91.89,3528.33,No
+7079-MBYWJ,Female,0,Yes,No,53,No,No phone service,DSL,No,Yes,No,Yes,Yes,No,Two year,No,Mailed check,61.05,3240.47,No
+7080-MWHFF,Female,0,Yes,No,51,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),64.75,3318.45,No
+7081-SFCDZ,Male,1,Yes,No,2,No,No phone service,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,57.69,97.15,No
+7082-WYGLM,Male,0,Yes,No,15,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),96.25,1434.34,No
+7083-NAQAG,Female,0,No,No,41,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),92.63,3816.3,No
+7084-HSXSL,Female,0,No,No,71,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic),91.24,6443.04,No
+7085-NNDYY,Female,1,Yes,No,11,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check,76.22,811.99,No
+7086-FCDRA,Male,0,No,No,7,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Bank transfer (automatic),57.3,396.54,No
+7087-CRDBA,Male,1,Yes,No,68,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,92.72,6289.91,No
+7088-SJGRE,Female,0,Yes,No,70,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),101.67,7111.02,No
+7089-NMSQS,Female,1,Yes,No,12,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),18.0,190.72,No
+7090-FDNBL,Male,0,Yes,No,29,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,24.36,710.73,No
+7091-RVRZP,Female,0,Yes,No,45,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,19.97,895.67,No
+7092-LFSVH,Female,0,No,No,14,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,36.73,525.2,Yes
+7093-BARRC,Male,0,No,No,23,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,30.3,700.91,No
+7094-ARKLG,Female,0,Yes,No,28,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Two year,No,Mailed check,99.37,2786.49,Yes
+7095-TTBCP,Male,0,No,No,46,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,83.86,3828.63,No
+7096-QDDSL,Male,0,No,Yes,22,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),58.1,1288.05,Yes
+7097-CQBFT,Female,0,No,Yes,30,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),80.21,2399.68,Yes
+7098-FBZFN,Female,0,No,No,21,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,58.0,1214.67,No
+7099-VZVJW,Male,0,Yes,No,55,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,61.11,3382.02,Yes
+7100-AHENX,Female,0,No,Yes,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),23.82,247.63,No
+7101-UZDUT,Male,1,No,No,16,No,No phone service,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),74.03,1211.5,No
+7102-LCCXH,Female,0,No,No,18,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),29.6,561.69,Yes
+7103-RYMFM,Male,0,Yes,Yes,66,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,One year,No,Credit card (automatic),87.31,5777.52,No
+7104-FEVJS,Female,1,Yes,No,68,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),95.0,6440.39,Yes
+7105-TPNEN,Female,1,Yes,No,36,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),98.07,3486.79,Yes
+7106-UEFSZ,Female,0,Yes,No,11,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),69.74,788.72,Yes
+7107-KVEPY,Female,0,Yes,No,55,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),93.4,5139.23,No
+7108-LNDNQ,Male,0,Yes,Yes,35,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,One year,Yes,Mailed check,79.92,2782.3,No
+7109-ZEJRY,Female,1,No,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),24.48,1541.23,No
+7110-FSXRL,Male,0,Yes,No,26,No,No phone service,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),79.87,2059.39,No
+7111-FGBDL,Female,0,No,No,72,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,64.05,4603.12,No
+7112-DASBD,Female,0,Yes,No,58,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,91.71,5329.68,No
+7113-QYTAE,Male,1,No,Yes,16,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),100.7,1588.93,No
+7114-TTKYX,Female,0,Yes,Yes,52,No,No phone service,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),73.36,3812.53,No
+7115-TTUDS,Female,0,No,No,20,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Credit card (automatic),88.16,1784.98,Yes
+7116-YFAJG,Male,0,Yes,No,25,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),61.5,1541.72,No
+7117-YLRZU,Male,0,Yes,Yes,18,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),82.69,1513.37,No
+7118-TZSFT,Male,0,Yes,No,49,No,No phone service,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,47.69,2359.48,No
+7119-HHRHA,Male,1,No,No,19,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check,87.36,1659.99,Yes
+7120-ZPSVR,Male,0,Yes,No,46,Yes,Yes,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,66.15,2996.17,No
+7121-QVHVT,Female,0,No,No,42,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,69.44,2894.36,No
+7122-EDXXZ,Female,0,No,Yes,54,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),65.91,3574.41,No
+7123-CXWUM,Male,0,Yes,No,72,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Credit card (automatic),78.54,5623.87,No
+7124-NLANF,Female,0,Yes,No,0,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,75.9, ,Yes
+7125-EBLBW,Female,0,Yes,No,72,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,76.06,5483.09,No
+7126-XVHDN,Male,0,Yes,No,7,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),74.96,554.11,No
+7127-SAWLV,Female,1,Yes,No,38,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),71.24,2695.62,No
+7128-BLLBS,Female,0,Yes,Yes,24,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,Two year,Yes,Credit card (automatic),96.2,2295.93,Yes
+7129-YNKRJ,Female,0,No,Yes,46,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,27.39,1258.89,No
+7130-JUQGK,Female,1,Yes,No,52,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),92.95,4840.42,Yes
+7131-WNBWT,Female,0,Yes,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.53,1145.78,No
+7132-GZYZK,Male,0,No,No,29,Yes,No,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic),72.73,2130.16,Yes
+7133-YVWPG,Female,0,No,No,68,No,No phone service,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),76.38,5177.86,No
+7134-FZNYP,Female,0,Yes,No,23,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),104.55,2407.05,No
+7135-NBKPC,Male,0,Yes,No,14,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,Yes,Mailed check,100.41,1414.64,No
+7136-DQFSM,Female,0,Yes,Yes,27,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,22.07,587.89,Yes
+7137-KCKPP,Male,0,No,No,38,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,76.73,2932.53,No
+7138-GAYYX,Male,0,No,No,48,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),82.79,3976.9,Yes
+7139-GQDXA,Male,0,Yes,No,60,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),93.44,5622.18,Yes
+7140-MWTWM,Female,1,Yes,Yes,16,Yes,Yes,DSL,No,No,No,No,Yes,No,Two year,Yes,Electronic check,57.48,923.56,No
+7141-CADBL,Male,0,Yes,No,22,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,73.79,1630.91,No
+7142-BELTS,Male,0,No,No,68,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,23.99,1618.67,No
+7143-BXPJK,Male,0,Yes,No,32,Yes,No,DSL,No,Yes,Yes,No,Yes,No,One year,No,Mailed check,67.32,2141.62,No
+7144-WMFLB,Female,0,Yes,No,17,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),18.94,346.47,No
+7145-DHFJB,Female,0,Yes,No,71,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),88.8,6317.51,No
+7146-QCFZA,Male,1,Yes,No,32,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Two year,No,Mailed check,83.62,2655.38,No
+7147-GNHHD,Male,0,No,No,71,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,Yes,Mailed check,95.57,6789.09,Yes
+7148-LUQYS,Female,0,Yes,No,67,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),25.01,1628.19,No
+7149-ULQPV,Male,0,Yes,Yes,66,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),68.61,4516.78,Yes
+7150-NKBWL,Female,0,No,No,42,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,49.47,2096.96,Yes
+7151-VSARM,Male,1,No,No,58,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,96.85,5614.8,No
+7152-FGRCQ,Female,0,Yes,Yes,70,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,96.98,6790.96,No
+7153-WCABT,Male,0,Yes,No,19,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,79.11,1442.76,Yes
+7154-WZAMB,Male,0,No,No,2,No,No phone service,DSL,No,No,No,No,No,No,One year,Yes,Credit card (automatic),43.88,79.91,No
+7155-JHQXV,Female,0,Yes,Yes,23,Yes,No,DSL,No,Yes,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),68.81,1589.4,No
+7156-BFGGJ,Male,1,No,No,46,No,No phone service,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),65.37,3016.33,No
+7157-QTYSH,Female,0,No,No,39,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,72.85,2860.4,Yes
+7158-EKVZK,Female,0,No,No,5,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,24.82,119.89,No
+7159-EABRQ,Female,0,Yes,Yes,40,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,72.97,2915.49,Yes
+7160-RALEJ,Female,0,No,No,12,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),19.74,210.24,No
+7161-QGRGN,Female,0,No,No,36,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.13,648.59,Yes
+7162-MKDPZ,Male,1,Yes,No,42,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,48.09,1994.55,Yes
+7163-RTVAV,Male,0,No,Yes,46,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),102.71,4687.7,Yes
+7164-FRZXK,Male,0,No,No,30,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Two year,No,Mailed check,84.54,2514.5,No
+7165-WQDFY,Female,0,No,No,29,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),83.75,2458.92,No
+7166-XXKHV,Male,0,Yes,Yes,49,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,One year,No,Electronic check,71.46,3496.13,No
+7167-AXQRL,Male,1,Yes,Yes,54,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),66.98,3621.32,No
+7168-ZTBNW,Male,0,No,Yes,58,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),67.83,3923.87,No
+7169-BTFNX,Male,0,Yes,No,24,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,No,Electronic check,85.7,2020.99,Yes
+7170-MAATY,Male,0,No,Yes,30,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,19.67,608.82,No
+7171-HYLBN,Male,0,No,No,24,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Mailed check,96.79,2279.52,No
+7172-ZGZRK,Female,0,No,No,38,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,89.33,3383.44,No
+7173-SKCWJ,Female,0,Yes,No,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),27.33,244.88,No
+7174-PTBTJ,Female,0,No,No,31,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),93.82,2913.03,Yes
+7175-PLUEC,Male,0,Yes,Yes,13,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic),63.8,814.87,No
+7176-KCFRV,Female,0,No,No,38,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,19.87,718.3,No
+7177-SHVKE,Male,0,Yes,No,62,Yes,No,Fiber optic,No,No,No,No,Yes,No,One year,Yes,Bank transfer (automatic),83.2,5142.38,No
+7178-UNJRT,Female,0,Yes,No,71,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Mailed check,73.26,5186.48,No
+7179-FCNBR,Female,0,No,No,32,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,One year,Yes,Mailed check,91.64,2917.02,Yes
+7180-LFQKK,Female,0,No,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),28.15,132.0,No
+7181-FSXQF,Male,0,No,Yes,16,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,70.04,1096.37,Yes
+7182-WCGAW,Male,0,Yes,No,7,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),96.43,681.03,No
+7183-BPEFQ,Female,0,No,No,55,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,One year,No,Electronic check,83.69,4606.12,No
+7184-VADGY,Male,0,No,No,71,Yes,Yes,DSL,No,No,Yes,No,Yes,No,One year,Yes,Electronic check,54.85,3913.56,No
+7185-BEKHB,Male,0,No,Yes,40,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),76.79,3068.94,No
+7186-NQESB,Male,0,No,No,12,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,One year,No,Credit card (automatic),86.82,1057.66,Yes
+7187-TGFEW,Male,0,Yes,No,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),22.91,19.47,No
+7188-NSEBA,Male,0,Yes,No,71,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,71.34,5073.83,No
+7189-LHUUH,Male,0,No,Yes,23,Yes,No,DSL,No,Yes,No,Yes,No,No,One year,No,Mailed check,53.48,1199.98,No
+7190-LKSRR,Female,0,No,No,8,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,83.02,611.39,No
+7191-BJZJE,Female,0,Yes,No,12,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Mailed check,65.89,798.23,No
+7192-EAUAQ,Female,0,Yes,Yes,18,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),92.0,1664.62,No
+7193-KCXTV,Male,0,No,Yes,47,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,116.23,5472.32,Yes
+7194-YXSNS,Female,0,No,No,65,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,92.85,6024.75,No
+7195-LEKMB,Male,0,Yes,Yes,20,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,Yes,Electronic check,93.1,1891.79,No
+7196-WXLMW,Male,0,No,No,50,Yes,No,Fiber optic,Yes,No,No,No,No,No,Two year,No,Mailed check,73.26,3653.8,Yes
+7197-LSNGV,Male,0,No,No,4,Yes,No,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),63.85,263.82,No
+7198-EFSTY,Male,0,Yes,No,0,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,Yes,Bank transfer (automatic),74.21, ,No
+7199-TAWKA,Female,0,Yes,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),26.03,138.49,No
+7200-PEKMB,Male,0,No,No,67,No,No phone service,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),67.99,4548.99,No
+7201-WNZMQ,Female,1,Yes,Yes,42,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,29.07,1207.88,Yes
+7202-VFXEZ,Male,1,Yes,No,58,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,25.58,1453.68,No
+7203-RNFPP,Female,0,Yes,No,1,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),101.95,133.0,No
+7204-ZWMKK,Male,0,No,Yes,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,32.21,40.64,Yes
+7205-KAAUG,Male,0,Yes,Yes,61,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Credit card (automatic),88.81,5426.47,Yes
+7206-KSQJU,Female,0,Yes,No,7,Yes,Yes,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,69.37,547.92,Yes
+7207-DMCNC,Female,0,Yes,Yes,11,Yes,No,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Electronic check,65.26,724.36,No
+7208-YRFQJ,Male,0,No,No,37,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,75.04,2750.43,No
+7209-NENCD,Female,0,No,No,44,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,One year,No,Mailed check,67.55,2968.28,No
+7210-QNHBL,Male,0,Yes,No,16,No,No phone service,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),75.85,1194.1,Yes
+7211-YSBYL,Female,1,Yes,No,32,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,One year,No,Mailed check,92.88,2964.24,No
+7212-PAHUH,Female,0,Yes,No,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,22.2,1079.75,No
+7213-DCYVB,Male,0,No,No,32,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Electronic check,94.8,3021.86,Yes
+7214-YVJRG,Female,0,No,Yes,27,Yes,No,DSL,Yes,No,Yes,No,No,Yes,One year,Yes,Mailed check,68.68,1826.49,No
+7215-FTEJJ,Male,0,Yes,No,5,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),104.0,551.85,Yes
+7216-DVSWN,Male,0,Yes,No,32,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),105.78,3390.94,Yes
+7217-EGJYF,Male,0,No,No,58,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),76.8,4449.89,No
+7218-SCYRL,Male,0,No,No,45,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,One year,Yes,Mailed check,79.91,3611.1,No
+7219-JJFQW,Female,0,Yes,No,65,No,No phone service,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,64.83,4223.37,No
+7220-FTPUU,Male,1,Yes,No,9,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,73.55,667.46,No
+7221-AAXDP,Male,0,No,No,0,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,34.25, ,No
+7222-UNAAS,Female,0,No,No,40,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic),97.76,3913.08,Yes
+7223-XJPYV,Male,0,No,No,13,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),104.53,1372.29,Yes
+7224-NRZVK,Female,0,Yes,No,43,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),79.97,3453.77,Yes
+7225-SHYCF,Male,0,Yes,No,65,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,19.79,1289.6,No
+7226-JEQTX,Female,1,No,Yes,24,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,Yes,Electronic check,73.31,1755.03,No
+7227-NQQAT,Female,1,No,Yes,40,Yes,Yes,DSL,No,Yes,No,Yes,No,No,One year,Yes,Bank transfer (automatic),63.11,2555.01,No
+7228-APZUN,Female,0,No,No,49,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,89.4,4371.04,Yes
+7229-HWWJC,Male,0,Yes,No,10,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),100.04,1008.23,Yes
+7230-PRYXF,Male,0,No,No,65,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,No,Mailed check,81.22,5287.58,No
+7231-GZHMH,Female,0,Yes,No,14,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),71.62,990.49,Yes
+7232-KPHKJ,Male,0,Yes,Yes,59,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),99.9,5877.94,No
+7233-CUXME,Female,0,No,Yes,48,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),70.28,3366.36,No
+7234-RNPQT,Male,0,No,Yes,10,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,75.29,743.06,No
+7235-ACCDZ,Female,0,No,No,52,Yes,No,DSL,No,Yes,No,No,No,Yes,One year,Yes,Credit card (automatic),64.5,3324.84,No
+7236-TRSAF,Female,0,No,Yes,14,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),32.22,438.05,No
+7237-VMNUB,Male,0,Yes,No,43,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,One year,No,Bank transfer (automatic),61.79,2662.29,No
+7238-VSKMB,Male,0,No,No,70,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,107.99,7584.62,Yes
+7239-EFXCG,Female,0,Yes,No,69,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,81.44,5630.45,Yes
+7240-DGAGT,Male,1,Yes,Yes,63,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),26.05,1589.16,No
+7241-UKSQX,Female,0,No,Yes,36,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check,108.13,3905.51,No
+7242-VFQUH,Male,0,No,Yes,40,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,19.16,755.24,No
+7243-PKHEA,Female,1,No,Yes,21,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,61.56,1301.82,No
+7244-TVRFA,Female,0,Yes,Yes,67,Yes,No,DSL,No,Yes,Yes,No,No,No,One year,Yes,Mailed check,67.22,4503.46,No
+7245-REPZA,Male,0,No,No,34,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,86.66,2942.59,No
+7246-PZJVV,Female,0,Yes,No,56,Yes,No,DSL,Yes,Yes,No,No,No,Yes,One year,No,Electronic check,70.8,3962.76,No
+7247-MHSQM,Male,0,No,No,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,27.66,718.71,No
+7248-ETFDB,Female,0,No,No,54,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,34.85,1908.79,No
+7249-LCJFM,Male,0,No,Yes,16,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,93.09,1489.05,Yes
+7250-ULPDC,Male,0,Yes,No,53,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,33.05,1773.36,No
+7251-ZQAPA,Male,0,Yes,No,3,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,88.2,283.4,No
+7252-BJRQU,Male,0,Yes,No,7,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,One year,Yes,Mailed check,62.76,452.66,Yes
+7253-EENWT,Male,1,No,No,25,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,89.89,2211.52,Yes
+7254-SCXZP,Female,0,No,No,35,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,57.56,2036.93,No
+7255-JRRYC,Male,0,Yes,Yes,51,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,27.02,1368.86,No
+7256-NTJWB,Female,0,No,Yes,26,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Two year,No,Electronic check,70.44,1845.75,Yes
+7257-CUDLG,Male,0,No,No,1,Yes,No,DSL,No,Yes,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),71.7,52.25,No
+7258-SAJZJ,Male,0,Yes,No,23,No,No phone service,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,97.69,2223.17,Yes
+7259-QZQUZ,Female,0,Yes,No,32,Yes,No,DSL,No,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),64.93,2117.29,No
+7260-QVNVR,Female,0,No,No,39,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),57.36,2217.9,No
+7261-JPJKH,Male,0,No,No,47,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),86.68,4096.88,Yes
+7262-MJRJM,Male,1,Yes,Yes,18,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),71.61,1291.35,No
+7263-DKJZL,Female,0,No,No,44,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),85.17,3739.08,No
+7264-AHTDD,Female,0,No,No,46,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),71.48,3287.18,No
+7265-JJMAT,Female,0,No,No,56,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,One year,No,Credit card (automatic),73.41,4084.94,No
+7266-FTPEM,Male,0,No,No,38,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,69.45,2638.82,No
+7267-ASHKD,Male,0,No,Yes,59,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),95.78,5629.37,Yes
+7268-JKFZG,Female,0,Yes,No,16,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,25.38,398.17,Yes
+7269-EPHLT,Female,0,Yes,Yes,51,Yes,No,DSL,Yes,Yes,No,No,No,No,Two year,Yes,Electronic check,62.35,3198.36,No
+7270-BNABC,Male,0,Yes,No,3,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),18.0,59.08,No
+7271-DJYXC,Male,1,No,Yes,7,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic),93.55,625.21,No
+7272-ZRPVM,Male,0,Yes,Yes,63,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,81.4,5145.23,No
+7273-GNTSE,Female,0,Yes,No,34,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,109.96,3738.5,Yes
+7274-YGVHB,Male,1,No,No,45,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),89.19,4002.71,Yes
+7275-ZQFAD,Male,0,Yes,No,44,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),28.54,1270.69,No
+7276-EYEDW,Male,1,Yes,No,50,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,71.97,3595.16,No
+7277-XFRNP,Female,0,Yes,No,17,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,One year,No,Credit card (automatic),85.1,1423.39,Yes
+7278-HUXTX,Male,1,Yes,No,13,Yes,No,DSL,No,Yes,No,No,No,No,One year,No,Mailed check,53.33,730.25,No
+7279-CRZNY,Male,0,Yes,No,3,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,67.12,201.01,No
+7280-JXYQS,Male,0,No,No,63,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Mailed check,83.73,5273.36,No
+7281-NHNZA,Male,0,Yes,Yes,16,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),74.97,1191.42,Yes
+7282-EMJQJ,Female,0,Yes,No,41,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,70.99,2934.19,No
+7283-RCHSM,Male,0,No,Yes,33,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,79.03,2597.49,No
+7284-TRHLZ,Male,1,Yes,No,11,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,76.76,813.46,No
+7285-ZASMA,Female,0,No,Yes,30,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,89.69,2677.13,No
+7286-RAHSV,Male,0,No,No,6,No,No phone service,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),87.39,550.88,No
+7287-KVWLE,Female,0,No,No,12,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,95.44,1161.92,Yes
+7288-RAXKU,Female,0,Yes,No,10,Yes,No,DSL,Yes,No,No,Yes,No,No,One year,Yes,Credit card (automatic),55.96,554.5,No
+7289-TMZVX,Male,0,Yes,No,60,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,No,Electronic check,98.47,5935.67,No
+7290-CMYVL,Female,1,No,Yes,41,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,No,Mailed check,85.62,3525.38,No
+7291-BGPRY,Male,0,Yes,No,67,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,86.07,5761.36,No
+7292-CKGZD,Female,0,No,No,31,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,93.0,2879.68,Yes
+7293-FHCRN,Male,0,Yes,No,14,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Two year,No,Bank transfer (automatic),88.84,1250.35,Yes
+7294-PXLHK,Female,0,Yes,No,44,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,106.21,4656.6,Yes
+7295-VNEST,Female,0,No,No,67,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),27.46,1839.91,No
+7296-FPPEA,Female,0,No,No,38,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),86.45,3291.27,Yes
+7297-TQTKN,Male,0,No,No,1,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,No,Mailed check,98.98,65.24,No
+7298-ZFRDB,Male,1,No,No,22,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Two year,Yes,Electronic check,83.69,1837.39,No
+7299-YDRNV,Male,0,Yes,No,67,Yes,Yes,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),62.53,4183.45,No
+7300-PSXVT,Male,0,No,No,37,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,24.1,912.26,No
+7301-DEMRS,Female,0,No,No,69,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,84.4,5786.71,No
+7302-UCEDN,Male,1,Yes,No,37,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,63.39,2337.8,Yes
+7303-RCWHR,Female,0,Yes,No,0,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,22.97, ,Yes
+7304-UAWZZ,Female,1,No,No,63,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check,90.7,5733.3,Yes
+7305-DKFLZ,Male,0,Yes,No,55,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),69.93,3845.28,Yes
+7306-UULYY,Male,1,No,No,52,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Two year,No,Bank transfer (automatic),70.78,3716.48,No
+7307-VVRCG,Female,0,Yes,No,70,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic),60.9,4276.24,No
+7308-UHEYM,Male,0,Yes,Yes,14,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,93.49,1300.66,Yes
+7309-WGJJJ,Male,0,Yes,No,66,No,No phone service,DSL,Yes,No,No,Yes,Yes,No,One year,No,Mailed check,56.54,3736.43,No
+7310-LHVHL,Female,0,Yes,Yes,16,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),25.64,403.16,No
+7311-WLAAL,Female,0,No,Yes,70,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,25.75,1819.69,No
+7312-RYDPG,Male,1,No,No,13,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,No,Mailed check,87.24,1107.48,No
+7313-LLHAB,Male,1,No,No,40,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,One year,Yes,Credit card (automatic),95.09,3787.13,Yes
+7314-NFHCB,Male,0,No,No,57,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,70.87,4048.7,Yes
+7315-DKDFH,Female,0,Yes,Yes,5,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),81.71,433.07,No
+7316-GACYS,Female,0,No,Yes,4,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Two year,Yes,Mailed check,95.86,339.4,No
+7317-CGKXX,Female,0,No,No,62,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,No,Mailed check,79.63,4964.55,No
+7318-UCMMR,Female,0,No,Yes,4,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),66.37,262.68,No
+7319-WHPGF,Female,0,No,Yes,44,No,No phone service,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,67.99,2953.88,No
+7320-HTLSS,Male,0,No,Yes,68,Yes,No,DSL,Yes,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic),75.6,5080.77,No
+7321-JYBXA,Male,0,No,No,44,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,96.8,4228.61,No
+7322-KVSHX,Female,1,No,No,35,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Mailed check,90.61,3170.96,Yes
+7323-DSNEY,Female,0,No,No,30,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),34.82,1043.28,No
+7324-UACBK,Female,1,No,No,46,No,No phone service,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),100.51,4636.12,No
+7325-LTSAM,Male,0,Yes,Yes,41,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),18.0,727.01,No
+7326-UXHBD,Male,0,Yes,No,36,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,One year,No,Credit card (automatic),103.06,3688.0,No
+7327-JLJCJ,Male,0,No,No,11,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),22.13,235.17,No
+7328-GMBUL,Male,0,Yes,Yes,48,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),100.48,4823.71,Yes
+7329-HXTDD,Female,0,Yes,Yes,54,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,76.13,4115.64,No
+7330-APJKN,Female,1,No,No,51,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),30.31,1530.03,No
+7331-NACUY,Male,0,No,Yes,5,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),72.56,380.83,No
+7332-WXMVX,Male,0,No,No,51,Yes,No,DSL,No,No,Yes,No,Yes,No,One year,Yes,Electronic check,66.13,3360.2,No
+7333-XDDKN,Female,0,Yes,No,53,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),74.73,3943.3,No
+7334-YHVXZ,Male,0,Yes,Yes,13,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Mailed check,95.9,1235.85,Yes
+7335-EFFTS,Female,0,No,No,61,No,No phone service,Fiber optic,Yes,No,No,Yes,Yes,No,Two year,Yes,Mailed check,90.19,5523.09,No
+7336-KCNTM,Female,0,No,No,38,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,102.68,3899.18,No
+7337-GQRQW,Male,0,Yes,No,34,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),18.0,598.11,No
+7338-HQWFG,Male,0,No,No,52,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Two year,Yes,Mailed check,62.57,3272.16,No
+7339-BJBTC,Female,1,Yes,No,37,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,100.05,3744.7,Yes
+7340-SPZJJ,Female,0,No,No,39,No,No phone service,DSL,No,No,Yes,No,No,Yes,One year,No,Electronic check,59.12,2309.87,No
+7341-FNFCY,Male,0,No,Yes,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,29.81,680.5,No
+7342-SCQHE,Female,0,No,No,67,Yes,No,DSL,Yes,Yes,No,Yes,No,No,One year,No,Electronic check,63.17,4253.11,Yes
+7343-MUAJY,Female,0,No,Yes,70,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),68.24,4764.69,No
+7344-KCLSZ,Female,0,Yes,No,9,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,One year,Yes,Credit card (automatic),98.91,890.72,Yes
+7345-RBVUR,Male,1,Yes,No,53,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Mailed check,81.61,4299.68,No
+7346-XUFLN,Female,0,Yes,Yes,1,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),27.95,23.85,Yes
+7347-MRSCP,Female,0,No,No,26,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,Two year,No,Credit card (automatic),88.33,2284.06,Yes
+7348-ANLEZ,Male,0,No,No,70,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Electronic check,93.44,6532.74,Yes
+7349-GBJUA,Male,0,No,Yes,12,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Two year,No,Bank transfer (automatic),89.68,1061.16,Yes
+7350-MLWAA,Female,0,Yes,Yes,27,Yes,No,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),74.14,1996.04,Yes
+7351-PESGP,Male,1,Yes,No,16,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Mailed check,83.2,1341.84,No
+7352-ASNAG,Male,0,No,No,53,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,No,Credit card (automatic),77.32,4095.57,No
+7353-BBSLV,Male,0,No,No,33,Yes,Yes,DSL,No,No,No,Yes,Yes,No,One year,Yes,Mailed check,67.38,2186.25,No
+7354-GTQRV,Female,1,No,Yes,43,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,89.34,3826.7,No
+7355-STTLT,Female,0,Yes,No,68,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic),97.56,6603.69,No
+7356-WTQBL,Male,1,Yes,No,38,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,76.53,2913.02,Yes
+7357-BCJMN,Female,0,No,No,53,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,89.82,4770.53,Yes
+7358-XULJT,Male,0,No,No,7,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),97.19,685.46,Yes
+7359-GXUSF,Female,0,Yes,No,15,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),84.79,1256.1,Yes
+7360-QVBEN,Female,0,No,No,69,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,57.77,3991.07,No
+7361-JTKZH,Female,1,Yes,No,62,Yes,Yes,DSL,Yes,Yes,No,No,No,No,Two year,No,Mailed check,51.58,3188.56,No
+7362-JAFFU,Male,0,Yes,No,47,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Electronic check,97.16,4543.76,No
+7363-JEHPU,Female,0,No,No,27,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,103.27,2803.13,No
+7364-ZBWKV,Male,0,No,No,14,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),71.65,1019.46,Yes
+7365-ARYAU,Female,0,No,No,62,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),69.2,4309.38,No
+7366-CZTXX,Male,0,Yes,Yes,57,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,96.46,5486.05,No
+7367-HKSEH,Male,1,No,Yes,17,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Electronic check,105.77,1821.68,No
+7368-CXFKL,Male,0,No,No,43,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),72.15,3092.58,No
+7369-KUXPW,Female,0,No,No,45,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic),92.9,4193.57,No
+7370-CZCBA,Male,0,Yes,No,34,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,31.2,1050.58,No
+7371-FWHUL,Female,0,No,No,67,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),64.35,4306.97,No
+7372-CMFGN,Male,1,No,No,9,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,27.85,202.23,No
+7373-UQFTS,Male,0,No,No,18,Yes,Yes,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Mailed check,65.16,1166.84,Yes
+7374-FWWQH,Female,0,Yes,Yes,6,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),84.07,506.24,No
+7375-JLEHD,Male,0,No,Yes,50,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),97.31,4857.3,Yes
+7376-DTDML,Female,1,Yes,No,47,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic),70.09,3329.35,No
+7377-BVZRS,Female,0,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),26.72,1900.59,No
+7378-FWULS,Male,0,No,No,39,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,Yes,Electronic check,90.91,3534.22,No
+7379-YQEHE,Male,0,Yes,No,10,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),22.81,210.0,No
+7380-HXEXG,Male,0,No,No,32,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,No,Two year,No,Mailed check,68.09,2167.6,No
+7381-MNDEH,Female,0,Yes,No,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,29.95,200.33,No
+7382-BUPWW,Female,0,No,No,48,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),30.83,1509.4,No
+7383-JVBLR,Male,0,No,Yes,49,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Two year,No,Mailed check,93.93,4588.55,No
+7384-MTWLG,Male,0,No,No,62,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,65.53,4048.4,No
+7385-PWZVF,Male,0,Yes,No,24,Yes,No,Fiber optic,Yes,No,No,No,No,No,One year,No,Bank transfer (automatic),79.43,1883.18,No
+7386-EPKQY,Male,0,Yes,No,22,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),101.97,2269.47,No
+7387-PJWLQ,Female,1,Yes,No,5,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),19.28,118.82,No
+7388-DNLCF,Female,0,Yes,Yes,30,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Two year,No,Electronic check,93.2,2793.88,No
+7389-SEDBA,Male,0,No,Yes,34,Yes,No,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),57.95,1942.38,No
+7390-LMQPN,Female,0,Yes,Yes,55,No,No phone service,DSL,Yes,Yes,No,Yes,Yes,No,Two year,Yes,Electronic check,71.04,3881.07,No
+7391-ZFTBW,Male,1,Yes,Yes,55,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,One year,No,Bank transfer (automatic),93.83,5164.06,No
+7392-JJDNK,Male,0,Yes,No,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.0,190.99,No
+7393-ZELXV,Female,0,Yes,No,20,No,No phone service,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),64.76,1253.88,No
+7394-UNWFV,Female,1,No,No,37,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,No,One year,No,Credit card (automatic),94.72,3498.21,Yes
+7395-PJFNA,Female,0,No,No,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,27.58,694.29,No
+7396-TFKEM,Male,0,Yes,Yes,1,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,71.04,66.69,No
+7397-JEXUK,Male,0,No,Yes,61,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),71.99,4421.18,No
+7398-BWSPQ,Male,0,No,No,53,Yes,No,Fiber optic,Yes,No,No,No,No,No,One year,Yes,Credit card (automatic),76.15,4048.93,Yes
+7399-AMERY,Male,0,Yes,Yes,37,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check,85.31,3134.78,No
+7400-NQSYA,Female,0,Yes,No,23,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,73.09,1675.22,No
+7401-HGTLU,Female,0,Yes,Yes,61,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,25.74,1567.57,No
+7402-MZUAZ,Male,0,Yes,No,2,No,No phone service,Fiber optic,Yes,No,No,No,No,Yes,One year,Yes,Mailed check,82.05,145.05,Yes
+7403-YBKZW,Female,1,Yes,No,32,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),22.88,712.76,No
+7404-MPAPR,Male,0,Yes,Yes,58,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,23.24,1378.06,No
+7405-JHVLG,Female,0,No,Yes,69,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,37.54,2570.71,No
+7406-JMGPW,Male,0,Yes,No,18,No,No phone service,Fiber optic,No,Yes,No,No,No,No,One year,No,Credit card (automatic),71.15,1302.27,Yes
+7407-TFMPS,Male,0,No,Yes,47,No,No phone service,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,78.21,3667.14,No
+7408-UMHRD,Female,0,Yes,No,13,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check,114.47,1487.6,Yes
+7409-SXTLV,Male,0,Yes,No,8,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),83.11,676.12,No
+7410-NNWEU,Male,1,No,Yes,25,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,81.1,2015.53,Yes
+7411-SNBUF,Male,0,No,No,64,Yes,No,DSL,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),77.21,4952.8,No
+7412-XVJLA,Male,0,No,No,50,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,One year,Yes,Credit card (automatic),83.45,4131.57,No
+7413-MBZRF,Male,1,Yes,No,35,Yes,No,DSL,No,No,No,Yes,No,No,One year,No,Bank transfer (automatic),59.55,2093.04,No
+7414-VAPCB,Male,0,Yes,No,20,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,58.95,1129.63,No
+7415-FHTXU,Female,0,Yes,Yes,10,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic),65.8,653.46,No
+7416-TPJGY,Female,0,Yes,Yes,19,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),93.05,1785.03,No
+7417-NPALS,Male,0,No,No,11,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,90.83,1011.58,No
+7418-MQVAX,Male,0,Yes,No,13,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic),69.86,882.21,No
+7419-VLUBH,Female,1,Yes,Yes,50,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),27.17,1335.11,No
+7420-CRWQT,Female,0,No,Yes,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),22.78,191.25,No
+7421-DYENS,Female,0,Yes,No,3,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check,79.06,240.9,Yes
+7422-WYQPL,Female,0,Yes,No,39,Yes,No,Fiber optic,No,No,No,Yes,No,No,One year,No,Bank transfer (automatic),86.05,3315.31,Yes
+7423-PSRQL,Female,1,Yes,Yes,20,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,98.67,1973.14,Yes
+7424-EBLKQ,Male,0,Yes,No,33,No,No phone service,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,67.01,2217.56,No
+7425-XSVPY,Male,0,No,No,10,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,95.25,946.84,No
+7426-YDRNZ,Female,0,No,No,15,No,No phone service,DSL,Yes,No,Yes,Yes,No,Yes,One year,Yes,Electronic check,69.06,1046.41,No
+7427-QAFDE,Female,0,No,Yes,32,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,21.26,684.79,No
+7428-CUMSZ,Male,0,Yes,Yes,50,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),25.69,1273.67,No
+7429-RMGUN,Female,0,No,No,30,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),18.74,523.48,No
+7430-UADDS,Male,0,No,No,39,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Mailed check,105.55,4119.12,No
+7431-NHHQZ,Female,0,Yes,No,38,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,107.11,4051.12,Yes
+7432-ZMSCY,Female,0,No,No,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),22.92,423.91,Yes
+7433-AJTZE,Male,0,Yes,No,20,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,One year,No,Bank transfer (automatic),69.69,1403.38,No
+7434-REBLP,Male,0,No,No,31,No,No phone service,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),68.11,2139.76,Yes
+7435-GZQLM,Male,0,No,No,2,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,96.87,192.98,Yes
+7436-MCQUL,Female,0,Yes,No,50,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,84.32,4227.08,Yes
+7437-LXQHA,Female,0,Yes,No,44,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,68.84,3000.07,Yes
+7438-VRRGE,Male,0,Yes,Yes,22,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,48.16,1064.43,No
+7439-MUHNZ,Male,0,No,No,27,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),109.95,2967.45,No
+7440-FFFXN,Female,0,Yes,No,23,Yes,No,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,67.29,1572.25,No
+7441-YYLBH,Male,0,No,Yes,47,Yes,No,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),67.6,3166.39,No
+7442-PKAZH,Male,1,Yes,No,55,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),66.29,3641.12,No
+7443-QYPSA,Male,0,Yes,Yes,7,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,One year,No,Credit card (automatic),77.56,564.1,Yes
+7444-SWYCF,Female,0,No,Yes,30,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,32.72,979.76,No
+7445-BYGNM,Female,0,No,No,1,Yes,Yes,DSL,No,No,No,Yes,No,No,Two year,Yes,Mailed check,61.93,39.75,Yes
+7446-SXHUG,Male,0,No,Yes,33,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,No,Mailed check,98.22,3292.29,No
+7447-ECJPU,Female,0,Yes,No,18,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,97.46,1732.71,No
+7448-WNKEX,Female,0,Yes,No,24,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),79.1,1897.11,No
+7449-KURYZ,Male,1,Yes,No,33,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),25.37,844.14,No
+7450-SRDAP,Female,0,No,Yes,23,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,Yes,Mailed check,92.05,2122.5,No
+7451-STGNW,Female,0,No,Yes,28,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),99.69,2787.53,No
+7452-CKYEH,Male,0,Yes,Yes,55,Yes,Yes,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),57.79,3174.75,No
+7453-MSGVF,Male,0,No,Yes,59,No,No phone service,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,64.26,3786.64,No
+7454-JPAUS,Female,0,Yes,No,0,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),26.02, ,No
+7455-WGKXB,Female,0,No,No,27,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Credit card (automatic),106.01,2905.27,Yes
+7456-MMLLT,Male,0,No,Yes,61,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),21.9,1331.5,No
+7457-EXXEZ,Female,1,No,No,38,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),28.55,1096.84,Yes
+7458-GBKVW,Female,0,Yes,No,14,Yes,Yes,DSL,No,No,Yes,No,No,Yes,One year,Yes,Electronic check,58.47,811.89,No
+7459-RVGXR,Male,0,No,Yes,43,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),22.14,944.92,Yes
+7460-DDGBG,Female,0,Yes,Yes,10,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,One year,Yes,Credit card (automatic),85.36,844.49,No
+7461-ZFRZG,Male,0,No,No,1,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Mailed check,92.64,61.64,Yes
+7462-SLGYR,Female,0,Yes,No,46,Yes,No,DSL,Yes,No,No,Yes,No,Yes,One year,No,Bank transfer (automatic),73.08,3358.47,No
+7463-LVXUW,Male,0,No,Yes,37,Yes,Yes,DSL,No,No,No,No,No,No,One year,Yes,Bank transfer (automatic),45.15,1662.41,No
+7464-HJFSV,Male,1,Yes,No,55,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Electronic check,97.51,5386.48,Yes
+7465-RQUEJ,Female,0,Yes,No,25,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,31.28,758.07,No
+7466-SBXEU,Male,0,No,No,62,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),90.15,5577.76,No
+7467-QWUNU,Female,0,No,Yes,30,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,One year,No,Credit card (automatic),72.06,2143.83,No
+7468-JQXCJ,Male,0,Yes,Yes,53,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,70.94,3788.67,Yes
+7469-ANUAP,Female,0,No,No,7,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,24.16,151.73,No
+7470-KUFDC,Female,0,Yes,No,7,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),115.23,817.86,No
+7471-KMYME,Female,0,Yes,No,57,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,96.69,5530.73,Yes
+7472-SBJRG,Male,0,Yes,No,60,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,98.69,5918.48,Yes
+7473-QLYGX,Male,1,Yes,Yes,68,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,75.37,5097.62,No
+7474-RTEAT,Female,0,Yes,No,23,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,87.38,1982.46,No
+7475-MHXHL,Female,1,Yes,No,1,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),93.93,111.13,Yes
+7476-TZXRC,Female,0,Yes,No,71,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,31.45,2207.74,No
+7477-CSNDS,Male,0,Yes,No,43,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),28.82,1247.1,No
+7478-YBVJK,Female,0,Yes,No,18,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),21.53,389.83,Yes
+7479-TFDZJ,Male,1,No,No,55,No,No phone service,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),88.2,4858.54,No
+7480-ESFUB,Male,0,No,No,65,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),91.5,5956.93,No
+7481-NKYNY,Female,1,Yes,No,20,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),100.36,1988.53,No
+7482-FMVDY,Male,0,Yes,No,56,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),25.89,1430.33,No
+7483-USFVW,Female,0,No,Yes,57,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),98.92,5652.74,No
+7484-HQBKD,Male,1,No,Yes,36,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,88.24,3164.05,No
+7485-PPNSY,Male,0,No,Yes,46,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),80.6,3652.6,Yes
+7486-EFFYC,Male,0,No,No,19,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,82.18,1574.4,Yes
+7487-ADUPY,Female,0,No,No,67,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Mailed check,91.14,6085.65,No
+7488-EKPBY,Female,0,No,No,71,Yes,No,DSL,Yes,No,No,No,Yes,No,Two year,Yes,Mailed check,62.57,4451.81,Yes
+7489-VDWLJ,Female,0,Yes,No,71,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),101.62,7242.88,No
+7490-YNFVT,Female,0,Yes,No,53,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),104.25,5525.59,No
+7491-ESRGL,Female,0,Yes,No,3,Yes,Yes,DSL,No,Yes,Yes,Yes,No,Yes,One year,No,Electronic check,72.67,237.93,No
+7492-WETVY,Female,0,Yes,Yes,26,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),27.88,727.96,No
+7493-HGYMP,Female,0,No,No,32,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Electronic check,97.09,3138.63,Yes
+7494-NNQLK,Male,0,No,No,70,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,56.06,3902.96,Yes
+7495-KRVPS,Male,0,No,No,39,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,20.57,802.07,No
+7496-KUKLB,Male,0,Yes,Yes,39,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),86.69,3394.37,No
+7497-GTCFU,Male,0,Yes,No,10,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Two year,Yes,Electronic check,95.7,953.19,No
+7498-WKKNU,Female,0,Yes,No,57,No,No phone service,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,75.31,4315.71,Yes
+7499-MELGS,Male,0,No,No,24,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),24.59,581.52,Yes
+7500-DQDZR,Male,0,Yes,No,6,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Two year,No,Mailed check,86.31,559.25,Yes
+7501-DZPQB,Female,0,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),103.31,7480.76,No
+7502-EVMQZ,Female,1,No,No,13,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),62.39,816.71,No
+7503-LKVBL,Female,0,No,No,1,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Two year,No,Mailed check,84.61,95.66,No
+7504-WFHMB,Male,0,No,No,5,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),94.9,498.33,Yes
+7505-BGXFT,Male,0,Yes,No,33,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),95.85,3139.31,No
+7506-LUHWJ,Female,0,Yes,Yes,7,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,One year,No,Mailed check,93.33,627.07,Yes
+7507-UVLSC,Male,0,Yes,No,61,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,25.21,1562.94,No
+7508-MJYYU,Male,0,Yes,No,37,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,94.19,3490.51,Yes
+7509-YZUQE,Male,1,No,Yes,23,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,48.55,1112.12,No
+7510-VEEXC,Female,0,Yes,No,0,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,30.49, ,No
+7511-DNQBK,Female,0,Yes,No,35,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,93.29,3217.43,Yes
+7512-FHESM,Female,1,No,No,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),27.1,294.29,No
+7513-ZAUXM,Female,0,Yes,No,71,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,18.0,1262.94,No
+7514-SLQXN,Female,0,Yes,No,21,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,19.39,425.55,No
+7515-PZMES,Male,1,Yes,No,34,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,One year,Yes,Mailed check,95.33,3261.12,Yes
+7516-SFTBH,Female,1,Yes,No,1,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Two year,No,Bank transfer (automatic),78.44,89.97,No
+7517-WQQQD,Male,0,Yes,No,9,Yes,Yes,DSL,No,Yes,Yes,Yes,No,Yes,One year,No,Electronic check,75.13,684.08,No
+7518-ZHUZF,Male,0,No,No,15,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,Yes,Electronic check,97.53,1433.0,No
+7519-RBRLB,Female,0,No,No,3,No,No phone service,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,85.49,268.28,Yes
+7520-SZBXW,Male,0,Yes,Yes,52,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,88.16,4596.91,No
+7521-PXHTS,Male,0,Yes,Yes,69,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,1266.9,No
+7522-PWXUQ,Male,0,Yes,No,71,Yes,No,DSL,No,No,No,No,No,Yes,One year,Yes,Credit card (automatic),53.17,3817.43,No
+7523-ZPREH,Female,0,No,No,19,No,No phone service,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),100.49,1875.46,Yes
+7524-XMNVH,Male,0,No,No,57,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,One year,Yes,Mailed check,85.51,4866.3,No
+7525-GAFNT,Male,0,No,Yes,36,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,94.47,3386.07,Yes
+7526-HLFVN,Female,0,Yes,No,3,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,81.37,247.56,No
+7527-DQJWG,Male,0,Yes,No,6,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Two year,Yes,Mailed check,64.4,386.67,No
+7528-WSDUT,Female,1,Yes,Yes,39,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,31.96,1241.76,No
+7529-LDMQD,Female,0,Yes,No,30,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),79.79,2414.25,No
+7530-JSPZF,Female,0,Yes,No,0,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Two year,Yes,Mailed check,71.36, ,No
+7531-ULFYQ,Male,0,No,Yes,67,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Mailed check,75.92,5065.82,No
+7532-NHXAC,Male,0,Yes,No,53,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Mailed check,93.66,4943.5,No
+7533-ERCVE,Male,0,No,Yes,36,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),65.9,2365.19,No
+7534-SVXHB,Female,0,No,No,72,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),108.78,7807.59,Yes
+7535-ULYEP,Male,0,No,No,70,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,27.11,1896.73,No
+7536-CMAUQ,Male,0,Yes,No,71,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,73.3,5200.99,No
+7537-CMLSM,Male,1,No,Yes,18,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),91.08,1623.71,No
+7538-MVNVX,Female,0,Yes,No,64,Yes,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),75.31,4837.32,No
+7539-WYSPN,Male,0,Yes,No,36,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),75.36,2711.77,Yes
+7540-EVSWS,Female,0,Yes,Yes,53,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),27.83,1496.24,No
+7541-MHZTW,Male,0,Yes,Yes,62,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),99.36,6156.42,Yes
+7542-QNABS,Male,0,No,Yes,11,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.0,197.52,No
+7543-FBUQC,Male,0,No,No,32,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),75.3,2398.34,No
+7544-MMAQK,Female,0,No,No,9,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,67.92,611.14,No
+7545-XCWAU,Male,1,Yes,No,20,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,98.05,1975.24,No
+7546-UKGDJ,Male,0,Yes,No,30,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,100.81,3016.07,Yes
+7547-STEAP,Female,0,No,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,23.73,1481.63,No
+7548-PZUPQ,Female,0,Yes,No,62,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,54.3,3350.35,No
+7549-RLSEV,Female,1,No,No,28,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,30.76,876.46,No
+7550-WLLMV,Female,0,No,No,24,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.0,420.4,No
+7551-EJQSH,Male,0,No,Yes,38,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),90.76,3465.91,Yes
+7552-CNRUA,Female,1,No,No,66,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),92.25,6089.72,No
+7553-AKPAE,Male,1,Yes,No,71,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,101.21,7216.33,Yes
+7554-LGTAX,Female,0,Yes,No,16,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),60.19,939.96,No
+7555-ELZRZ,Female,0,Yes,No,13,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,22.72,265.84,No
+7556-ATBQH,Female,0,Yes,Yes,51,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),94.02,4782.7,No
+7557-UCXMN,Female,1,Yes,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),32.7,691.71,Yes
+7558-PAHTZ,Female,0,No,No,14,Yes,No,Fiber optic,No,No,Yes,No,No,No,One year,No,Credit card (automatic),76.97,1049.93,Yes
+7559-ZNGMM,Female,0,Yes,No,2,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,85.26,182.95,Yes
+7560-KJWKA,Female,0,No,No,29,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),106.88,3099.44,Yes
+7561-TRKRY,Male,0,No,Yes,28,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,96.75,2699.41,No
+7562-YUQAN,Male,0,No,Yes,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),24.03,977.49,No
+7563-VWUZN,Male,0,Yes,Yes,14,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic),56.94,785.22,Yes
+7564-CMHWU,Female,0,No,Yes,52,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,20.71,1109.93,No
+7565-LKDBH,Male,1,Yes,Yes,49,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,26.35,1276.44,No
+7566-FGZSP,Male,1,Yes,No,33,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,23.88,761.6,No
+7567-EWRNM,Male,0,Yes,Yes,13,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),104.77,1377.93,Yes
+7568-PWTMS,Female,0,Yes,Yes,37,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),25.24,929.56,Yes
+7569-YHXQE,Female,0,Yes,No,49,Yes,Yes,DSL,No,No,No,No,No,Yes,Two year,No,Credit card (automatic),58.36,2900.42,No
+7570-ZSKFX,Female,0,Yes,No,27,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),96.82,2603.62,No
+7571-VBRCH,Male,0,No,No,19,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),65.01,1252.11,No
+7572-PFNLP,Male,1,Yes,No,36,Yes,Yes,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),57.22,2081.56,No
+7573-VDVFA,Male,0,Yes,No,25,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,No,Mailed check,92.41,2299.82,No
+7574-LHELW,Male,0,No,No,29,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),67.78,1950.76,No
+7575-QTDBJ,Male,1,No,No,25,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,98.81,2485.08,Yes
+7576-UXCMK,Female,0,No,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),26.62,597.14,No
+7577-TEMWM,Female,0,Yes,No,52,Yes,Yes,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),63.93,3296.15,No
+7578-UQQGZ,Female,0,No,No,33,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,89.35,2925.98,Yes
+7579-FYZNW,Male,0,No,No,34,Yes,No,DSL,Yes,Yes,No,No,Yes,No,One year,No,Bank transfer (automatic),66.6,2213.67,No
+7580-TTBDB,Male,0,Yes,Yes,47,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,88.72,4181.75,No
+7581-AWEAY,Female,0,Yes,No,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),33.15,856.66,No
+7582-GVZNY,Male,1,No,Yes,7,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,No,Mailed check,96.09,669.39,No
+7583-ZDDJP,Male,0,Yes,Yes,62,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,88.88,5476.73,Yes
+7584-UEEHG,Male,0,Yes,Yes,4,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),22.58,68.36,No
+7585-YKWBC,Female,0,No,No,41,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,24.92,1012.16,No
+7586-VFBQD,Female,0,No,No,19,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),84.92,1600.03,Yes
+7587-BKPNQ,Male,0,No,No,15,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,95.15,1429.61,Yes
+7588-AGJHP,Female,0,No,No,3,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,No,Electronic check,91.31,285.6,Yes
+7589-FRYRK,Female,0,No,Yes,65,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,71.61,4700.04,No
+7590-LQTHA,Female,0,Yes,No,31,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,18.0,557.6,No
+7591-SRCRB,Female,1,Yes,No,25,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,One year,No,Electronic check,62.36,1581.31,Yes
+7592-RTATC,Male,0,No,Yes,54,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),32.32,1728.68,No
+7593-GSJZY,Female,0,Yes,No,2,No,No phone service,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Credit card (automatic),77.15,120.8,No
+7594-ZCEEQ,Male,0,Yes,No,41,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,Yes,One year,No,Bank transfer (automatic),84.6,3461.55,No
+7595-LTGER,Female,1,No,Yes,36,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,31.94,1117.89,Yes
+7596-QSHNY,Female,0,No,No,40,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),28.36,1134.69,No
+7597-QYLBU,Female,0,Yes,Yes,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),22.74,189.05,No
+7598-MBDHE,Female,0,Yes,No,69,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),19.81,1327.8,No
+7599-SQHCB,Female,0,No,No,17,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,Yes,Credit card (automatic),98.73,1713.13,No
